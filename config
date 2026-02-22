@@ -1,0 +1,49 @@
+# Claude Code-inspired Ghostty theme
+# Dark warm background with copper/orange accents
+
+# Background and foreground
+background = 2d2a2e
+foreground = d4d0c8
+
+# Cursor
+cursor-color = d4a574
+cursor-style = block
+
+# Selection
+selection-background = 4a4548
+selection-foreground = e8e4dc
+
+# Normal colors (0-7)
+palette = 0=#1e1c1f
+palette = 1=#e06c75
+palette = 2=#8a9a7b
+palette = 3=#d4a574
+palette = 4=#7b9aad
+palette = 5=#b38dad
+palette = 6=#7bbfb4
+palette = 7=#d4d0c8
+
+# Bright colors (8-15)
+palette = 8=#4a4548
+palette = 9=#e88a93
+palette = 10=#a3b594
+palette = 11=#e0bb8e
+palette = 12=#96b5c7
+palette = 13=#c9a7c4
+palette = 14=#96d4ca
+palette = 15=#ede9e0
+
+# Font
+font-family = JetBrains Mono
+font-size = 18
+
+# Window
+window-padding-x = 12
+window-padding-y = 8
+window-theme = dark
+
+# macOS specific
+macos-titlebar-style = native
+window-decoration = true
+macos-icon = custom
+macos-custom-icon = /Users/snehal/.config/ghostty/icon.png
